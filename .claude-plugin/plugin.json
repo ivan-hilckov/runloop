@@ -1,6 +1,6 @@
 {
   "name": "runloop",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Personal skills, agents, and hooks for Claude Code",
   "author": { "name": "Ivan Hilckov" },
   "repository": "https://github.com/ivan-hilckov/runloop",

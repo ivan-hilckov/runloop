@@ -14,6 +14,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 .claude-plugin/
   plugin.json          # plugin manifest (name, version, author)
 skills/                # published skills — auto-discovered by SKILL.md in subdirectories
+reference/             # shared reference files (commit-convention, status-protocol, artifact-format)
 hooks/                 # hooks — auto-discovered by hooks.json
 ```
 
@@ -38,7 +39,9 @@ claude --plugin-dir .
 
 ## Implemented skills
 
-(none yet)
+- `/dive` — research codebase, create GitHub Issue, write adaptive implementation plan
+- `/deep` — execute plan via parallel subagents, commit in parts, verify
+- `/done` — code review, manual QA, push, create PR
 
 ## Local skills (development)
 
